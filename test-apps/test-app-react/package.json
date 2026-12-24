@@ -29,13 +29,13 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vite": "^8.4.3",
-    "storybook": "^10.6.6",
-    "@storybook/react-vite": "^10.6.6",
+    "storybook": "^11.0.7",
+    "@storybook/react-vite": "^11.0.7",
     "@chromatic-com/storybook": "^5.6.1",
-    "@storybook/addon-docs": "^10.6.6",
-    "@storybook/addon-onboarding": "^10.6.6",
-    "eslint-plugin-storybook": "^10.6.6",
-    "@storybook/addon-a11y": "^10.6.6",
-    "@storybook/addon-vitest": "^10.6.6"
+    "@storybook/addon-docs": "^11.0.7",
+    "@storybook/addon-onboarding": "^11.0.7",
+    "eslint-plugin-storybook": "^11.0.7",
+    "@storybook/addon-a11y": "^11.0.7",
+    "@storybook/addon-vitest": "^11.0.7"
   }
 }
